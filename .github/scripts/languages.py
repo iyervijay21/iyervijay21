@@ -34,8 +34,10 @@ for repo in get(f"https://api.github.com/users/{USER}/repos?per_page=100&type=ow
         totals[lang] = totals.get(lang, 0) + n / size
 
 ranked = sorted(totals.items(), key=lambda kv: -kv[1])
-top, rest = ranked[:TOP], sum(v for _, v in ranked[TOP:])
-if rest:
+grand = sum(totals.values()) or 1
+top = [kv for kv in ranked[:TOP] if kv[1] / grand >= 0.01]  # under 1% goes to "Other"
+rest = grand - sum(v for _, v in top)
+if rest / grand >= 0.001:
     top.append(("Other", rest))
 total = sum(v for _, v in top) or 1
 
