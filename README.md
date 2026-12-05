@@ -110,7 +110,7 @@ TinyML on earables.
 
 | Period | Role |
 | --- | --- |
-| Jan 2026 – Oct 2026 | **Junior Software Developer** · Flowcate GmbH, Karlsruhe<br><sub>MCP-based agents and skills over real-time location data, DeepHub® platform core, TimescaleDB and Grafana analytics</sub> |
+| Jan 2026 – Oct 2026 | **Junior Software Developer** · Flowcate GmbH, Heidelberg<br><sub>MCP-based agents and skills over real-time location data, DeepHub® platform core, TimescaleDB and Grafana analytics</sub> |
 | Sept 2025 – Dec 2025 | **Research Assistant** · FZI Forschungszentrum Informatik<br><sub>Generative video (GANs, diffusion) and more robust deepfake detection, following my Master's thesis (1.0)</sub> |
 | Mar 2023 – Dec 2025 | **Research Assistant** · TecoLab, KIT<br><sub>Explainable CNNs for print forensics (80% less manual effort), TinyML on the OpenEarable, predictive maintenance models</sub> |
 | Mar 2023 – May 2023 | **Working Student** · Access@KIT |
