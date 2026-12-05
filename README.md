@@ -97,6 +97,7 @@ TinyML on earables.
 
 | Repository | What it is |
 | --- | --- |
+| [**floorpilot**](https://github.com/iyervijay21/floorpilot) | Ask a warehouse floor what happened. Router, analyst, writer and checker agents pick a skill, query an MCP server of spatial analytics over forklift and people positions, and send a PDF safety report in which every number is checked against the tool results |
 | [**scholaragent**](https://github.com/iyervijay21/scholaragent) | Multi-agent research assistant. Planner, searcher, reader, writer and verifier agents work through MCP tools and load skills on demand; the verifier checks every claim against its source passage |
 | [**reviewcrew**](https://github.com/iyervijay21/reviewcrew) | Pull-request reviewer. Security, correctness and style agents with MCP tools and sandboxed test runs; a judge keeps only findings backed by a failing test, a linter rule or the code itself |
 | [**deepfake-detection**](https://github.com/iyervijay21/deepfake-detection) | Spots deepfakes by checking for a real pulse: rPPG signals from 14 facial regions become heatmaps for a CNN + Vision Transformer fusion model. Master's thesis, FZI |
