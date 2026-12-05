@@ -3,7 +3,7 @@
 <p align="center">
   <b>Software Developer · Agentic AI</b> · Building AI agents that understand and act on the physical world
   <br>
-  Karlsruhe, Germany
+  Heidelberg, Germany
 </p>
 
 <p align="center">
