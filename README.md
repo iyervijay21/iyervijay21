@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://iyervijay21.github.io/Vijay_Portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-iyervijay21.github.io-7c3aed"></a>
   <a href="https://www.linkedin.com/in/iyer-vijay/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-iyer--vijay-0077B5?logo=linkedin&logoColor=white"></a>
-  <a href="https://iyervijay21.github.io/Vijay_Portfolio/Vijay_CV.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-PDF-16a34a?logo=readdotcv&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/iyer-vijay/"><img alt="Resume on request via LinkedIn" src="https://img.shields.io/badge/Resume-on%20request%20via%20LinkedIn-16a34a?logo=readdotcv&logoColor=white"></a>
 </p>
 
 ---
